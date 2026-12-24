@@ -1,0 +1,18 @@
+schema_version = "1.4"
+artifacts = ["/workspace/review.md","/workspace/answer.json"]
+
+[task]
+name = "oplys/packet-06"
+version = "0.1.0"
+description = "Review a synthetic home health fax."
+
+[agent]
+timeout_sec = 900
+
+[verifier]
+timeout_sec = 60
+
+[environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 3072
